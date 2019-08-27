@@ -1,4 +1,3 @@
-# Server
 This document contains information that can be usefull when implementing the go-smtp server.
 
 
