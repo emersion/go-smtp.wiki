@@ -53,7 +53,7 @@ func main() {
 
 
 ## Use alternate authentication methods
-I you keep yourself to using methods that are supported by
+If you keep yourself to using methods that are supported by
 [go-sasl](https://github.com/emersion/go-sasl), which is used by go-smtp, then
 it should be fairly easy.
 
